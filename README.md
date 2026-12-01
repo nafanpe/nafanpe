@@ -93,7 +93,7 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 <p align="center">
   <a href="https://nafanpe.vercel.app"><img src="https://img.shields.io/badge/Website-nafanpe.vercel.app-0e75b6?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/nafanpe/"><img src="https://img.shields.io/badge/LinkedIn-nafanpe-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/itz_na_f_an"><img src="https://img.shields.io/badge/Instagram-itz__na__f__an-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://instagram.com/nafan_p_e"><img src="https://img.shields.io/badge/Instagram-nafan__p__e-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:nafan.official@gmail.com"><img src="https://img.shields.io/badge/Email-nafan.official@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
