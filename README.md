@@ -54,8 +54,6 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 ## 🧩 More Projects
 
 - **[Netflix Clone Anime](https://github.com/nafanpe/Netflix-Clone-Anime)** — Netflix-style anime streaming UI built with React. Use a US VPN for the full catalog.
-- **[Brototype Connect](https://github.com/nafanpe/brototypexflame)** — Complaint management system for students and staff, built with React, TypeScript, and Supabase.
-- **[EMahal](https://github.com/nafanpe/EMahal)** — Full-stack app with a React client, Express API, and SQLite database.
 - **Vyuha** — Tech-fest website for the CSE Association at KMCT IETM, including Razorpay-powered event registrations and ticketing.
 - **[Flame AI v1](https://github.com/nafanpe/Flame-AI-v1)** — An earlier personal AI assistant built in Python.
 - **[ToDoList](https://github.com/nafanpe/ToDoList)** — A React to-do list app.
