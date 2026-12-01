@@ -47,7 +47,6 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 | **[TutorFlow](https://github.com/nafanpe/tutorflow)** · [Live](https://tutorflow-nafan.vercel.app/) | Role-based 1-on-1 tutoring platform with session management, live notes, and AI lesson planning | React · Express · PostgreSQL · Gemini AI |
 | **[BookMyVenue](https://github.com/nafanpe/BookMyVenue)** | Open-source community venue booking MVP — role-based dashboards for users, admins, and venue owners | React · REST APIs · Razorpay |
 | **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)** | Modular Jarvis-style assistant with real-time system telemetry, app control, and a Python core | Next.js · Node.js · Socket.io · Python |
-| **[Prompt Pixels](https://github.com/nafanpe/prompt-pixels)** | AI image generator that turns text prompts into images with a clean, responsive UI | React · TypeScript · Supabase · Gemini AI |
 | **[Flame Invoice Generator](https://github.com/nafanpe/Simple-Invoice-Generator)** · [Live](https://flame-invoice-generator.vercel.app/) | Fast invoice maker with live preview, multiple currencies, and PDF export — no frameworks | HTML · CSS · JavaScript |
 
 ---
