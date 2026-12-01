@@ -78,8 +78,12 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=nafanpe&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Nafan's GitHub stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nafanpe&layout=compact&theme=tokyonight&langs_count=8" alt="Top languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nafanpe&theme=tokyonight" alt="Nafan's GitHub profile summary" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nafanpe&theme=tokyonight" alt="Nafan's GitHub stats" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nafanpe&theme=tokyonight" alt="Most used languages" />
 </p>
 
 <p align="center">
