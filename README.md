@@ -22,7 +22,6 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 - 🛠️ Building and maintaining **[ConnectMC](https://connectmc.in)** — Kerala's Minecraft server directory with live player counts and voting
 - 🤖 Exploring AI assistants and agentic systems through **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)**
 - 🌱 Learning more about advanced React patterns, data structures & algorithms, and AI integration
-- 💼 Contributed web design at **Thintry**, an AI-focused startup (now closed)
 - 🏆 Participated in a state-level programming competition in school
 - 🤝 Open to collaborating on open-source projects
 
