@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://nafanpe.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nafanpe.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/nafanpe/"><img src="https://img.shields.io/badge/LinkedIn-nafanpe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/itz_na_f_an"><img src="https://img.shields.io/badge/Instagram-itz__na__f__an-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://instagram.com/itz_na_f_an"><img src="https://img.shields.io/badge/Instagram-nafan__p__e-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:nafan.official@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
