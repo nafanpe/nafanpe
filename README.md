@@ -1,8 +1,17 @@
 <h1 align="center">Hi, I'm Nafan P E 👋</h1>
 
 <p align="center">
-  <b>Full-Stack Developer</b> · React · Next.js · Node.js · Python<br/>
+  <b>Full-Stack Developer · AI-powered tools & community platforms</b><br/>
+  React · Next.js · Node.js · PostgreSQL<br/>
   📍 Malappuram, Kerala, India
+</p>
+
+<p align="center">
+  <b>Live:</b> <a href="https://connectmc.in">ConnectMC</a> ·
+  <a href="https://tutorflow-nafan.vercel.app/">TutorFlow</a> ·
+  <a href="https://flame-invoice-generator.vercel.app/">Flame Invoice</a>
+  <br/>
+  <b>Open source:</b> <a href="https://github.com/nafanpe/BookMyVenue">BookMyVenue</a>
 </p>
 
 <p align="center">
@@ -11,6 +20,18 @@
   <a href="https://instagram.com/nafan_p_e"><img src="https://img.shields.io/badge/Instagram-nafan__p__e-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:nafan.official@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[ConnectMC](https://github.com/nafanpe/connect-mc)** · [Live](https://connectmc.in) | Kerala's Minecraft server directory — live player counts, voting, server profiles, owner and admin dashboards | Next.js · Express · PostgreSQL · Supabase · Cloudinary |
+| **[TutorFlow](https://github.com/nafanpe/tutorflow)** · [Live](https://tutorflow-nafan.vercel.app/) | Role-based 1-on-1 tutoring platform with session management, live notes, and AI lesson planning | React · Express · PostgreSQL · Gemini AI |
+| **[BookMyVenue](https://github.com/nafanpe/BookMyVenue)** | Open-source community venue booking MVP — role-based dashboards for users, admins, and venue owners | React · REST APIs · Razorpay |
+| **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)** | Modular Jarvis-style assistant with real-time system telemetry, app control, and a Python core | Next.js · Node.js · Socket.io · Python |
+| **[Flame Invoice Generator](https://github.com/nafanpe/Simple-Invoice-Generator)** · [Live](https://flame-invoice-generator.vercel.app/) | Fast invoice maker with live preview, multiple currencies, and PDF export — no frameworks | HTML · CSS · JavaScript |
 
 ---
 
@@ -34,20 +55,8 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 </p>
 
 <p align="center">
-  <b>Also working with:</b> Razorpay · Gemini AI · Socket.io · REST APIs · JWT Auth
+  <b>Also working with:</b> Razorpay · Gemini AI · Socket.io · Cloudinary · REST APIs · JWT Auth
 </p>
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **[ConnectMC](https://connectmc.in)** | Kerala's Minecraft server directory — live player counts, voting, and listings for Java, Bedrock & crossplay servers | Next.js · Vercel |
-| **[TutorFlow](https://github.com/nafanpe/tutorflow)** · [Live](https://tutorflow-nafan.vercel.app/) | Role-based 1-on-1 tutoring platform with session management, live notes, and AI lesson planning | React · Express · PostgreSQL · Gemini AI |
-| **[BookMyVenue](https://github.com/nafanpe/BookMyVenue)** | Open-source community venue booking MVP — role-based dashboards for users, admins, and venue owners | React · REST APIs · Razorpay |
-| **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)** | Modular Jarvis-style assistant with real-time system telemetry, app control, and a Python core | Next.js · Node.js · Socket.io · Python |
-| **[Flame Invoice Generator](https://github.com/nafanpe/Simple-Invoice-Generator)** · [Live](https://flame-invoice-generator.vercel.app/) | Fast invoice maker with live preview, multiple currencies, and PDF export — no frameworks | HTML · CSS · JavaScript |
 
 ---
 
