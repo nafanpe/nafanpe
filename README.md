@@ -1,9 +1,9 @@
-<h1 align="center">Hi, I'm Nafan P E 👋</h1>
+<h1 align="center">Nafan P E</h1>
 
 <p align="center">
   <b>Full-Stack Developer · AI-powered tools & community platforms</b><br/>
   React · Next.js · Node.js · PostgreSQL<br/>
-  📍 Malappuram, Kerala, India
+  Malappuram, Kerala, India
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
@@ -35,20 +35,20 @@
 
 ---
 
-## 💫 About Me
+## About Me
 
 I'm a full-stack developer who enjoys taking products from idea to deployment. I work across **React, Next.js, Node.js, Express, PostgreSQL, and Python**, and I'm especially interested in AI-powered tools, education platforms, and community-driven products.
 
-- 🔭 Currently building **[TutorFlow](https://github.com/nafanpe/tutorflow)** — a 1-on-1 tutoring platform with AI-assisted lesson planning and live notes
-- 🛠️ Building and maintaining **[ConnectMC](https://connectmc.in)** — Kerala's Minecraft server directory with live player counts and voting
-- 🤖 Exploring AI assistants and agentic systems through **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)**
-- 🌱 Learning more about advanced React patterns, data structures & algorithms, and AI integration
-- 🏆 Participated in a state-level programming competition in school
-- 🤝 Open to collaborating on open-source projects
+- **Currently building:** **[TutorFlow](https://github.com/nafanpe/tutorflow)** — a 1-on-1 tutoring platform with AI-assisted lesson planning and live notes
+- **Maintaining:** **[ConnectMC](https://connectmc.in)** — Kerala's Minecraft server directory with live player counts and voting
+- **Exploring:** AI assistants and agentic systems through **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)**
+- **Learning:** Advanced React patterns, data structures & algorithms, and AI integration
+- **Achievement:** Participated in a state-level programming competition in school
+- **Open to:** Collaborating on open-source projects
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,tailwind,html,css,py,postgres,supabase,git,github,vercel,linux&perline=8" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, Tailwind CSS, HTML, CSS, Python, PostgreSQL, Supabase, Git, GitHub, Vercel and Linux" />
@@ -60,7 +60,7 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 
 ---
 
-## 🧩 More Projects
+## More Projects
 
 - **[Netflix Clone Anime](https://github.com/nafanpe/Netflix-Clone-Anime)** — Netflix-style anime streaming UI built with React. Use a US VPN for the full catalog.
 - **Vyuha** — Tech-fest website for the CSE Association at KMCT IETM, including Razorpay-powered event registrations and ticketing.
@@ -73,14 +73,14 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 
 ---
 
-## 🎓 Education
+## Education
 
-- **B.Tech in Computer Science & Engineering** — KMCT Institute of Emerging Technology & Management
+- **B.Tech in Computer Science & Engineering** — KMCT Institute of Emerging Technology & Management · Expected 2030
 - **Computer Science** — PPMHSS, Malappuram, Kerala
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nafanpe&theme=tokyonight" alt="Nafan's GitHub profile summary" />
@@ -97,7 +97,7 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://nafanpe.vercel.app"><img src="https://img.shields.io/badge/Website-nafanpe.vercel.app-0e75b6?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
@@ -108,7 +108,7 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 
 ---
 
-## 💰 Support My Work
+## Support My Work
 
 If you find my projects useful, you can support me here:
 
