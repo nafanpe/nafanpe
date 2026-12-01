@@ -34,7 +34,7 @@ I'm a full-stack developer who enjoys taking products from idea to deployment. I
 </p>
 
 <p align="center">
-  <b>Also working with:</b> Razorpay · Gemini AI · Socket.io · SQLite · REST APIs · JWT Auth
+  <b>Also working with:</b> Razorpay · Gemini AI · Socket.io · REST APIs · JWT Auth
 </p>
 
 ---
