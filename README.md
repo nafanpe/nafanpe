@@ -11,8 +11,7 @@
   <a href="https://tutorflow-nafan.vercel.app/">TutorFlow</a> ·
   <a href="https://flame-invoice-generator.vercel.app/">Flame Invoice</a>
   <br/>
-  <b>Open source:</b> <a href="https://github.com/nafanpe/connect-mc">ConnectMC</a> ·
-  <a href="https://github.com/nafanpe/BookMyVenue">BookMyVenue</a>
+  <b>Open source:</b> <a href="https://github.com/nafanpe/connect-mc">ConnectMC</a>
 </p>
 
 <p align="center">
@@ -30,7 +29,6 @@
 | :--- | :--- | :--- |
 | **[ConnectMC](https://github.com/nafanpe/connect-mc)** · [Live](https://connectmc.in) | Open-source Kerala Minecraft server directory — live player counts, voting, server profiles, owner and admin dashboards | Next.js · Express · PostgreSQL · Supabase · Cloudinary |
 | **[TutorFlow](https://github.com/nafanpe/tutorflow)** · [Live](https://tutorflow-nafan.vercel.app/) | Role-based 1-on-1 tutoring platform with session management, live notes, and AI lesson planning | React · Express · PostgreSQL · Gemini AI |
-| **[BookMyVenue](https://github.com/nafanpe/BookMyVenue)** | Open-source community venue booking MVP — role-based dashboards for users, admins, and venue owners | React · REST APIs · Razorpay |
 | **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)** | Modular Jarvis-style assistant with real-time system telemetry, app control, and a Python core | Next.js · Node.js · Socket.io · Python |
 | **[Flame Invoice Generator](https://github.com/nafanpe/Simple-Invoice-Generator)** · [Live](https://flame-invoice-generator.vercel.app/) | Fast invoice maker with live preview, multiple currencies, and PDF export — no frameworks | HTML · CSS · JavaScript |
 
