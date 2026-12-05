@@ -11,7 +11,8 @@
   <a href="https://tutorflow-nafan.vercel.app/">TutorFlow</a> ·
   <a href="https://flame-invoice-generator.vercel.app/">Flame Invoice</a>
   <br/>
-  <b>Open source:</b> <a href="https://github.com/nafanpe/BookMyVenue">BookMyVenue</a>
+  <b>Open source:</b> <a href="https://github.com/nafanpe/connect-mc">ConnectMC</a> ·
+  <a href="https://github.com/nafanpe/BookMyVenue">BookMyVenue</a>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
-| **[ConnectMC](https://github.com/nafanpe/connect-mc)** · [Live](https://connectmc.in) | Kerala's Minecraft server directory — live player counts, voting, server profiles, owner and admin dashboards | Next.js · Express · PostgreSQL · Supabase · Cloudinary |
+| **[ConnectMC](https://github.com/nafanpe/connect-mc)** · [Live](https://connectmc.in) | Open-source Kerala Minecraft server directory — live player counts, voting, server profiles, owner and admin dashboards | Next.js · Express · PostgreSQL · Supabase · Cloudinary |
 | **[TutorFlow](https://github.com/nafanpe/tutorflow)** · [Live](https://tutorflow-nafan.vercel.app/) | Role-based 1-on-1 tutoring platform with session management, live notes, and AI lesson planning | React · Express · PostgreSQL · Gemini AI |
 | **[BookMyVenue](https://github.com/nafanpe/BookMyVenue)** | Open-source community venue booking MVP — role-based dashboards for users, admins, and venue owners | React · REST APIs · Razorpay |
 | **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)** | Modular Jarvis-style assistant with real-time system telemetry, app control, and a Python core | Next.js · Node.js · Socket.io · Python |
@@ -40,7 +41,7 @@
 I'm a full-stack developer who enjoys taking products from idea to deployment. I work across **React, Next.js, Node.js, Express, PostgreSQL, and Python**, and I'm especially interested in AI-powered tools, education platforms, and community-driven products.
 
 - **Currently building:** **[TutorFlow](https://github.com/nafanpe/tutorflow)** — a 1-on-1 tutoring platform with AI-assisted lesson planning and live notes
-- **Maintaining:** **[ConnectMC](https://connectmc.in)** — Kerala's Minecraft server directory with live player counts and voting
+- **Maintaining:** **[ConnectMC](https://connectmc.in)** — an open-source Kerala Minecraft server directory with live player counts and voting
 - **Exploring:** AI assistants and agentic systems through **[Flame AI](https://github.com/nafanpe/flame-ai-jarvis)**
 - **Learning:** Advanced React patterns, data structures & algorithms, and AI integration
 - **Achievement:** Participated in a state-level programming competition in school
